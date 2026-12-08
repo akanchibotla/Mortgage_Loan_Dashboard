@@ -438,5 +438,10 @@
     "date": "2026-12-07",
     "rate": 7.02,
     "src": "NerdWallet"
+  },
+  {
+    "date": "2026-12-08",
+    "rate": 7.2,
+    "src": "NerdWallet"
   }
 ]

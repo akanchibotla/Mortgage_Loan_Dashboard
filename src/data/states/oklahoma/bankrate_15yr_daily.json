@@ -610,7 +610,7 @@
   },
   {
     "date": "2026-12-08",
-    "rate": 6.76,
+    "rate": 6.63,
     "src": "Bankrate",
     "field": "intro",
     "method": "static_html"
