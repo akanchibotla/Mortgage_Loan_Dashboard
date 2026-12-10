@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-09-09",
-    "rate": 6.06,
-    "src": "NerdWallet"
-  },
-  {
-    "date": "2026-09-10",
-    "rate": 6.19,
-    "src": "NerdWallet"
-  },
-  {
     "date": "2026-09-11",
     "rate": 6.19,
     "src": "NerdWallet"
@@ -441,6 +431,11 @@
   },
   {
     "date": "2026-12-08",
+    "rate": 6.65,
+    "src": "NerdWallet"
+  },
+  {
+    "date": "2026-12-09",
     "rate": 6.65,
     "src": "NerdWallet"
   }
