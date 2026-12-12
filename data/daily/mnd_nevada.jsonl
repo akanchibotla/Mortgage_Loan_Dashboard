@@ -125,3 +125,4 @@
 {"date_iso": "2026-12-08", "term_15": 6.95, "term_30": 7.35, "as_of_raw": "12/8/2026", "fetched_at_utc": "2026-12-08T23:39:50+00:00", "state_slug": "nevada", "source": "mnd_live"}
 {"date_iso": "2026-12-09", "term_15": 6.94, "term_30": 7.33, "as_of_raw": "12/9/2026", "fetched_at_utc": "2026-12-10T03:00:09+00:00", "state_slug": "nevada", "source": "mnd_live"}
 {"date_iso": "2026-12-10", "term_15": 6.94, "term_30": 7.33, "as_of_raw": "12/10/2026", "fetched_at_utc": "2026-12-11T05:54:14+00:00", "state_slug": "nevada", "source": "mnd_live"}
+{"date_iso": "2026-12-11", "term_15": 6.87, "term_30": 7.25, "as_of_raw": "12/11/2026", "fetched_at_utc": "2026-12-12T05:47:48+00:00", "state_slug": "nevada", "source": "mnd_live"}
