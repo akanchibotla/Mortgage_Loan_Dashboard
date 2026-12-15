@@ -125,3 +125,4 @@
 {"date_iso": "2026-12-09", "term_15": 6.94, "term_30": 7.33, "as_of_raw": "12/9/2026", "fetched_at_utc": "2026-12-10T02:59:47+00:00", "state_slug": "maine", "source": "mnd_live"}
 {"date_iso": "2026-12-10", "term_15": 6.94, "term_30": 7.33, "as_of_raw": "12/10/2026", "fetched_at_utc": "2026-12-11T05:53:53+00:00", "state_slug": "maine", "source": "mnd_live"}
 {"date_iso": "2026-12-11", "term_15": 6.87, "term_30": 7.25, "as_of_raw": "12/11/2026", "fetched_at_utc": "2026-12-14T03:51:49+00:00", "state_slug": "maine", "source": "mnd_live"}
+{"date_iso": "2026-12-14", "term_15": 6.87, "term_30": 7.25, "as_of_raw": "12/14/2026", "fetched_at_utc": "2026-12-15T10:05:42+00:00", "state_slug": "maine", "source": "mnd_live"}
