@@ -126,3 +126,4 @@
 {"date_iso": "2026-12-10", "term_15": 6.94, "term_30": 7.33, "as_of_raw": "12/10/2026", "fetched_at_utc": "2026-12-11T05:54:28+00:00", "state_slug": "north-dakota", "source": "mnd_live"}
 {"date_iso": "2026-12-11", "term_15": 6.87, "term_30": 7.25, "as_of_raw": "12/11/2026", "fetched_at_utc": "2026-12-14T03:52:21+00:00", "state_slug": "north-dakota", "source": "mnd_live"}
 {"date_iso": "2026-12-14", "term_15": 6.87, "term_30": 7.25, "as_of_raw": "12/14/2026", "fetched_at_utc": "2026-12-15T10:06:20+00:00", "state_slug": "north-dakota", "source": "mnd_live"}
+{"date_iso": "2026-12-15", "term_15": 6.86, "term_30": 7.24, "as_of_raw": "12/15/2026", "fetched_at_utc": "2026-12-16T06:05:32+00:00", "state_slug": "north-dakota", "source": "mnd_live"}
