@@ -36,3 +36,4 @@
 {"date_iso": "2026-10-04", "term_15": 6.875, "term_30": 7.625, "term_15_apr": 7.35, "term_30_apr": 7.907, "fetched_at_utc": "2026-10-04T22:00:02+00:00", "source": "rocket_live", "source_method": "static"}
 {"date_iso": "2026-10-07", "term_15": 6.875, "term_30": 7.625, "term_15_apr": 7.35, "term_30_apr": 7.907, "fetched_at_utc": "2026-10-09T18:09:36+00:00", "source": "rocket_live", "source_method": "wayback_20261007"}
 {"date_iso": "2026-11-10", "term_15": 6.875, "term_30": 7.125, "term_15_apr": 7.35, "term_30_apr": 7.436, "fetched_at_utc": "2026-11-21T18:53:26+00:00", "source": "rocket_live", "source_method": "wayback_20261110"}
+{"date_iso": "2026-12-17", "term_15": null, "term_30": 7.25, "term_15_apr": null, "term_30_apr": 7.599, "fetched_at_utc": "2026-12-20T17:03:21+00:00", "source": "rocket_live", "source_method": "wayback_20261217"}
