@@ -132,3 +132,4 @@
 {"date_iso": "2026-12-16", "term_15": 6.85, "term_30": 7.25, "as_of_raw": "12/16/2026", "fetched_at_utc": "2026-12-17T18:08:27+00:00", "state_slug": "oklahoma", "source": "mnd_live"}
 {"date_iso": "2026-12-17", "term_15": 6.88, "term_30": 7.33, "as_of_raw": "12/17/2026", "fetched_at_utc": "2026-12-18T17:52:51+00:00", "state_slug": "oklahoma", "source": "mnd_live"}
 {"date_iso": "2026-12-18", "term_15": 6.9, "term_30": 7.37, "as_of_raw": "12/18/2026", "fetched_at_utc": "2026-12-20T17:24:31+00:00", "state_slug": "oklahoma", "source": "mnd_live"}
+{"date_iso": "2026-12-21", "term_15": 6.92, "term_30": 7.4, "as_of_raw": "12/21/2026", "fetched_at_utc": "2026-12-21T21:18:11+00:00", "state_slug": "oklahoma", "source": "mnd_live"}

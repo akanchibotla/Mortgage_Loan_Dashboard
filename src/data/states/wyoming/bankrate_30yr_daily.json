@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-09-21",
-    "rate": 7.12,
-    "src": "Bankrate",
-    "field": "table",
-    "method": "static_html"
-  },
-  {
     "date": "2026-09-22",
     "rate": 7.15,
     "src": "Bankrate",
@@ -603,6 +596,13 @@
   },
   {
     "date": "2026-12-20",
+    "rate": 7.26,
+    "src": "Bankrate",
+    "field": "table",
+    "method": "static_html"
+  },
+  {
+    "date": "2026-12-21",
     "rate": 7.26,
     "src": "Bankrate",
     "field": "table",

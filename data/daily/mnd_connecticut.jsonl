@@ -130,3 +130,4 @@
 {"date_iso": "2026-12-16", "term_15": 6.85, "term_30": 7.25, "as_of_raw": "12/16/2026", "fetched_at_utc": "2026-12-17T18:07:12+00:00", "state_slug": "connecticut", "source": "mnd_live"}
 {"date_iso": "2026-12-17", "term_15": 6.88, "term_30": 7.33, "as_of_raw": "12/17/2026", "fetched_at_utc": "2026-12-18T17:51:35+00:00", "state_slug": "connecticut", "source": "mnd_live"}
 {"date_iso": "2026-12-18", "term_15": 6.9, "term_30": 7.37, "as_of_raw": "12/18/2026", "fetched_at_utc": "2026-12-20T17:23:12+00:00", "state_slug": "connecticut", "source": "mnd_live"}
+{"date_iso": "2026-12-21", "term_15": 6.92, "term_30": 7.4, "as_of_raw": "12/21/2026", "fetched_at_utc": "2026-12-21T21:16:56+00:00", "state_slug": "connecticut", "source": "mnd_live"}
