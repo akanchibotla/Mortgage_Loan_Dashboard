@@ -663,5 +663,10 @@
     "date": "2026-12-17",
     "rate": 7.15,
     "src": "FRED PMMS"
+  },
+  {
+    "date": "2026-12-24",
+    "rate": 7.21,
+    "src": "FRED PMMS"
   }
 ]
