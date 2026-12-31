@@ -135,3 +135,4 @@
 {"date_iso": "2026-12-28", "term_15": 6.93, "term_30": 7.42, "as_of_raw": "12/28/2026", "fetched_at_utc": "2026-12-28T22:31:20+00:00", "state_slug": "florida", "source": "mnd_live"}
 {"date_iso": "2026-12-29", "term_15": 6.95, "term_30": 7.44, "as_of_raw": "12/29/2026", "fetched_at_utc": "2026-12-29T20:06:23+00:00", "state_slug": "florida", "source": "mnd_live"}
 {"date_iso": "2026-12-30", "term_15": 6.95, "term_30": 7.44, "as_of_raw": "12/30/2026", "fetched_at_utc": "2026-12-30T23:14:39+00:00", "state_slug": "florida", "source": "mnd_live"}
+{"date_iso": "2026-12-31", "term_15": 7.01, "term_30": 7.51, "as_of_raw": "12/31/2026", "fetched_at_utc": "2026-12-31T19:59:54+00:00", "state_slug": "florida", "source": "mnd_live"}
