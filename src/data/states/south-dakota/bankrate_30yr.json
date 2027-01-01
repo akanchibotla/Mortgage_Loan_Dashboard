@@ -184,5 +184,11 @@
     "date": "2026-12-31",
     "rate": 7.08,
     "src": "Bankrate (live)"
+  },
+  {
+    "m": "2027-01",
+    "date": "2027-01-01",
+    "rate": 7.1,
+    "src": "Bankrate (live)"
   }
 ]

@@ -184,5 +184,11 @@
     "date": "2026-12-31",
     "rate": 7.01,
     "src": "Mortgage News Daily"
+  },
+  {
+    "m": "2027-01",
+    "date": "2027-01-15",
+    "rate": null,
+    "src": "no archive"
   }
 ]
