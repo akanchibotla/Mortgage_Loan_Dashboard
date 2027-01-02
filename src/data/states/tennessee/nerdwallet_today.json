@@ -1,15 +1,15 @@
 {
-  "fetched_at_utc": "2027-01-01T20:00:02+00:00",
-  "as_of_raw": "January 1, 2027 2:59 PM EST",
-  "as_of_iso": "2027-01-01",
+  "fetched_at_utc": "2027-01-02T18:25:12+00:00",
+  "as_of_raw": "January 2, 2027 1:20 PM EST",
+  "as_of_iso": "2027-01-02",
   "term_15": {
-    "rate_pct": 6.47,
-    "apr_pct": 6.47,
-    "as_of_iso": "2027-01-01"
+    "rate_pct": 6.73,
+    "apr_pct": 6.76,
+    "as_of_iso": "2027-01-02"
   },
   "term_30": {
-    "rate_pct": 7.23,
-    "apr_pct": 7.23,
-    "as_of_iso": "2027-01-01"
+    "rate_pct": 7.52,
+    "apr_pct": 7.53,
+    "as_of_iso": "2027-01-02"
   }
 }

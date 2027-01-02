@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2027-01-01T20:00:29+00:00",
+  "built_at_utc": "2027-01-02T18:25:38+00:00",
   "n_states": 51,
   "states": [
     {
@@ -146,7 +146,7 @@
       "live_trailing": true,
       "latest_15": 6.72,
       "latest_15_month": "2027-01",
-      "latest_30": 7.47,
+      "latest_30": 7.49,
       "latest_30_month": "2027-01",
       "hmda_15": {
         "n": 2944,
